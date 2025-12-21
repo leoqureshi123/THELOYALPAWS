@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 25 30% 15%;
+
+    --card: 40 40% 99%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 40 40% 99%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 35 85% 55%;
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 30 25% 90%;
+    --secondary-foreground: 25 30% 25%;
+
+    --muted: 35 20% 94%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 25 70% 45%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 25% 88%;
+    --input: 35 25% 88%;
+    --ring: 35 85% 55%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --paw-gold: 35 85% 55%;
+    --paw-cream: 40 40% 96%;
+    --paw-brown: 25 35% 30%;
+    --paw-tan: 30 30% 75%;
+    --paw-orange: 25 80% 50%;
+    --paw-soft: 35 40% 92%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(35 85% 55% / 0.1), hsl(25 70% 45% / 0.05));
+    --gradient-card: linear-gradient(180deg, hsl(40 40% 99%), hsl(35 40% 97%));
+    --gradient-warm: linear-gradient(135deg, hsl(35 85% 55%), hsl(25 80% 50%));
+    --gradient-banner: linear-gradient(90deg, hsl(35 85% 55% / 0.9), hsl(25 70% 45% / 0.8));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(25 30% 15% / 0.08);
+    --shadow-card: 0 8px 30px -8px hsl(25 30% 15% / 0.12);
+    --shadow-hover: 0 12px 40px -8px hsl(35 85% 55% / 0.25);
+    --shadow-glow: 0 0 30px hsl(35 85% 55% / 0.3);
+  }
+
+  .dark {
+    --background: 25 25% 10%;
+    --foreground: 40 30% 95%;
+
+    --card: 25 20% 14%;
+    --card-foreground: 40 30% 95%;
+
+    --popover: 25 20% 14%;
+    --popover-foreground: 40 30% 95%;
+
+    --primary: 35 85% 55%;
+    --primary-foreground: 25 25% 10%;
+
+    --secondary: 25 20% 20%;
+    --secondary-foreground: 40 30% 90%;
+
+    --muted: 25 15% 20%;
+    --muted-foreground: 35 20% 60%;
+
+    --accent: 30 70% 50%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 35 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Nunito', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fredoka', sans-serif;
+  }
+}
+
+@layer components {
+  .paw-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .paw-section {
+    @apply py-16 md:py-24;
+  }
+
+  .paw-card {
+    @apply bg-card rounded-2xl overflow-hidden transition-all duration-300;
+    box-shadow: var(--shadow-card);
+  }
+
+  .paw-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+  }
+
+  .paw-gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-warm);
+  }
+
+  .paw-button {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold transition-all duration-300;
+  }
+
+  .paw-button-primary {
+    @apply paw-button bg-primary text-primary-foreground hover:scale-105;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .paw-button-primary:hover {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .paw-button-outline {
+    @apply paw-button border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground;
+  }
+
+  .paw-filter-button {
+    @apply px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 border-2;
+  }
+
+  .paw-filter-active {
+    @apply bg-primary text-primary-foreground border-primary;
+  }
+
+  .paw-filter-inactive {
+    @apply bg-card text-foreground border-border hover:border-primary hover:text-primary;
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-bounce-slow {
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { 
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
