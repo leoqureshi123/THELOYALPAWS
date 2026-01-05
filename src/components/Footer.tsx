@@ -17,8 +17,8 @@ export const Footer = () => {
 
           {/* Social Icons */}
           <div className="flex items-center gap-4">
-            <SocialIcon platform="instagram" href="https://instagram.com" />
-            <SocialIcon platform="facebook" href="https://facebook.com" />
+            <SocialIcon platform="instagram" href="https://www.instagram.com/loyalpaws22?igsh=a3h5a2ZzZ2V5Mmc2&utm_source=qr" />
+            <SocialIcon platform="facebook" href="https://www.facebook.com/share/1ARJ1eZQcu/?mibextid=wwXIfr" />
             <SocialIcon platform="whatsapp" href="https://wa.me/923161271617" />
           </div>
 

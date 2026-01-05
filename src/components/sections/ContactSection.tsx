@@ -52,8 +52,8 @@ export const ContactSection = () => {
             <div>
               <h4 className="font-semibold text-foreground mb-4">Connect With Us</h4>
               <div className="flex items-center gap-4">
-                <SocialIcon platform="instagram" href="https://instagram.com/loyalpaws" />
-                <SocialIcon platform="facebook" href="https://facebook.com/loyalpaws" />
+                <SocialIcon platform="instagram" href="https://www.instagram.com/loyalpaws22?igsh=a3h5a2ZzZ2V5Mmc2&utm_source=qr" />
+                <SocialIcon platform="facebook" href="https://www.facebook.com/share/1ARJ1eZQcu/?mibextid=wwXIfr" />
                 <SocialIcon platform="whatsapp" href="https://wa.me/923161271617" />
               </div>
             </div>
@@ -74,7 +74,7 @@ export const ContactSection = () => {
                 </p>
                 <div className="flex flex-col gap-3">
                   <a
-                    href="https://instagram.com/loyalpaws"
+                    href="https://www.instagram.com/loyalpaws22?igsh=a3h5a2ZzZ2V5Mmc2&utm_source=qr"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-3 bg-gradient-to-r from-pink-500 to-orange-500 text-background py-3 px-6 rounded-full font-semibold transition-all hover:scale-105 hover:shadow-lg"
@@ -85,7 +85,7 @@ export const ContactSection = () => {
                     Follow on Instagram
                   </a>
                   <a
-                    href="https://facebook.com/loyalpaws"
+                    href="https://www.facebook.com/share/1ARJ1eZQcu/?mibextid=wwXIfr"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-3 bg-blue-600 text-background py-3 px-6 rounded-full font-semibold transition-all hover:scale-105 hover:shadow-lg"
